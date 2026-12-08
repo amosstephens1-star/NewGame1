@@ -1,0 +1,8 @@
+OurGame1/Library/
+OurGame1/Temp/
+OurGame1/Logs/
+OurGame1/UserSettings/
+OurGame1/.vscode/
+*.csproj
+*.sln
+*.slnx
